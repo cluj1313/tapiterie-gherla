@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cluj1313.github.io/tapiterie-gherla/sitemap.xml
