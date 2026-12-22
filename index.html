@@ -114,12 +114,21 @@ h2[id]{scroll-margin-top:138px}
 #lbdots span{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.35)}
 #lbdots span.on{background:#fff}
 #lbcount{color:rgba(255,255,255,.75);font-size:13px;margin-top:8px;font-family:Arial,sans-serif}
+
+#searchbox{position:fixed;inset:0;background:rgba(10,16,13,.6);display:none;z-index:60}
+#searchbox.open{display:block}
+#searchpanel{background:var(--paper);color:var(--ink);margin:14px;border-radius:16px;padding:16px;max-height:82vh;overflow:auto}
+#searchinput{width:100%;padding:13px 14px;font-size:16px;border:1px solid var(--line);border-radius:12px;background:var(--cream);color:var(--ink)}
+.sresult{padding:11px 6px;border-bottom:1px solid var(--line);cursor:pointer}
+.sresult b{display:block;font-size:15px}
+.sresult span{font-size:13px;color:var(--muted)}
+mark{background:#ffe58a;color:#22332c;border-radius:3px}
 </style>
 </head>
 <body>
 <header><div class="wrap">
 <div class="toprow"><div class="logo">TAPIȚERIE GHERLA<small>Mai bine decât originalul</small></div>
-<button class="themebtn" id="themebtn" aria-label="Schimbă tema luminos / întunecat">🌙</button></div>
+<div style="display:flex;gap:8px"><button class="themebtn" id="themebtn" aria-label="Schimbă tema luminos / întunecat">🌙</button><button class="themebtn" id="searchbtn" aria-label="Caută în pagină">🔍</button></div></div>
 <nav class="tabs"><a href="#lucrari">Lucrări recente</a><a href="#categorii">Categorii</a><a href="#stofe">Stofe</a><a href="#contact">Contact</a></nav>
 </div></header>
 
@@ -196,6 +205,9 @@ h2[id]{scroll-margin-top:138px}
 <section>
 <h2 id="contact">Contact — unde ne găsești</h2>
 <p class="places">Atelierul e în <strong>Gherla, Strada Plugarilor 1</strong>, județul Cluj. Program: luni–vineri 10:00–20:00, sâmbătă 12:00–16:30.</p>
+<p style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px">
+<a href="https://www.google.com/maps/search/?api=1&query=Tapi%C8%9Berie+Gherla+Strada+Plugarilor+1+Gherla" target="_blank" rel="noopener" style="flex:1;min-width:150px;text-align:center;background:var(--accent);color:#fff;text-decoration:none;padding:12px;border-radius:12px;font-family:Arial,sans-serif;font-weight:bold;font-size:15px">📍 Google Maps</a>
+<a href="https://waze.com/ul?ll=47.0335702,23.9130754&navigate=yes" target="_blank" rel="noopener" style="flex:1;min-width:150px;text-align:center;background:#0a2a5e;color:#fff;text-decoration:none;padding:12px;border-radius:12px;font-family:Arial,sans-serif;font-weight:bold;font-size:15px">🧭 Waze</a></p>
 <p class="places">Clienții noștri vin din Gherla · Dej · Cluj și din Mintiu, Fizeș, Bunești, Nima, Sic, Bonț, Nicula, Săcălaia, Țaga, Sucutard, Lac, Geaca, Iclod, Livada, Bonțida, Jucu... și altele.</p>
 </section>
 
@@ -211,6 +223,7 @@ h2[id]{scroll-margin-top:138px}
 
 <footer>Tapițerie Gherla · Strada Plugarilor 1, Gherla · Tel. 0770.148.119<br>Mai bine decât originalul.</footer>
 <div class="floatbar"><a class="wa" href="https://wa.me/c/40779229770" target="_blank" rel="noopener">💬 WhatsApp<small>0779.229.770</small></a><a class="tel" href="tel:+40770148119"><svg width="19" height="19" viewBox="0 0 24 24" fill="#fff" style="vertical-align:-3px" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.4 21 3 13.6 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2z"/></svg> Telefon<small>0770.148.119</small></a></div>
+<div id="searchbox"><div id="searchpanel"><input id="searchinput" type="search" placeholder="Caută: canapea, stofe, preț, contact..."><div id="searchresults"></div></div></div>
 <div id="lightbox"><button id="lbclose" aria-label="Închide">✕</button><img id="lbimg" alt="Poză mărită"><div id="lbdots"></div><div id="lbcount"></div></div>
 <script>
 (function(){
@@ -247,5 +260,33 @@ set(saved||(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)')
 b.addEventListener('click',function(){set(document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark')});})();
 </script>
 <script>if("serviceWorker" in navigator){navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){r.unregister()})});if(window.caches){caches.keys().then(function(ks){ks.forEach(function(k){caches.delete(k)})})}}</script>
+<script>
+(function(){
+var box=document.getElementById("searchbox"),inp=document.getElementById("searchinput"),res=document.getElementById("searchresults");
+var items=[];
+document.querySelectorAll("h1,h2,h3,p,summary,.card .txt").forEach(function(el){
+ var t=(el.innerText||"").trim().replace(/\s+/g," ");
+ if(t.length>2)items.push({el:el,text:t,title:/^H[123]$/.test(el.tagName)});});
+function norm(s){return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")}
+function open(){box.classList.add("open");history.pushState({cautare:true},"");setTimeout(function(){inp.focus()},50);render("");}
+function close(){box.classList.remove("open");}
+function render(q){
+ q=norm(q.trim());
+ var found=q?items.filter(function(i){return norm(i.text).indexOf(q)>-1}).slice(0,30):items.filter(function(i){return i.title});
+ res.innerHTML=found.length?found.map(function(i,n){
+   return '<div class="sresult" data-n="'+items.indexOf(i)+'"><b>'+i.text.slice(0,80)+'</b>'+(i.title?'':'<span>'+i.text.slice(80,180)+'</span>')+'</div>'}).join("")
+  :'<div class="sresult">Nimic găsit. Încearcă alt cuvânt.</div>';
+ res.querySelectorAll(".sresult[data-n]").forEach(function(d){
+  d.addEventListener("click",function(){
+   var it=items[+d.getAttribute("data-n")];close();
+   it.el.scrollIntoView({behavior:"smooth",block:"center"});
+   it.el.style.outline="3px solid #e8b93e";it.el.style.borderRadius="8px";
+   setTimeout(function(){it.el.style.outline=""},2200);});});}
+document.getElementById("searchbtn").addEventListener("click",open);
+inp.addEventListener("input",function(){render(inp.value)});
+box.addEventListener("click",function(e){if(e.target===box)history.back()});
+window.addEventListener("popstate",close);
+})();
+</script>
 </body>
 </html>
