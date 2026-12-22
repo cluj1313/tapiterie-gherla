@@ -62,12 +62,50 @@ details p{margin-top:10px;color:var(--muted);font-size:17px}
 footer{padding:36px 0 90px;text-align:center;color:var(--muted);font-size:15px;border-top:1px solid var(--line)}
 .floatbar{position:fixed;left:16px;right:16px;bottom:16px;display:flex;gap:10px}.floatbar a{flex:1;color:#fff;text-align:center;text-decoration:none;padding:16px;border-radius:999px;font-family:Arial,sans-serif;font-weight:bold;font-size:17px;box-shadow:0 10px 24px rgba(34,51,44,.3)}.floatbar .wa{background:#25d366}.floatbar .tel{background:var(--accent)}
 @media(min-width:700px){.floatbar{left:auto;right:24px;width:380px}}
+
+/* compact, organizat */
+body{font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;font-size:16px;line-height:1.6}
+.wrap{max-width:820px}
+.toprow{display:flex;justify-content:space-between;align-items:center;padding:12px 0 8px}
+.logo{font-size:20px;letter-spacing:.4px}
+.logo small{font-size:12px}
+.themebtn{font-size:20px;width:42px;height:42px;border-radius:50%;padding:0;line-height:1}
+.tabs{padding:0 0 12px;overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{white-space:nowrap;font-size:14px;padding:7px 13px}
+.hero{padding:34px 0 18px}
+.hero h1{font-size:27px;line-height:1.35;font-weight:800}
+.hero p{font-size:16px;margin-bottom:14px}
+.stars{font-size:16px}
+.hero img{max-height:420px;margin-top:18px;cursor:zoom-in}
+section{padding:28px 0}
+h2{font-size:21px;font-weight:800;margin-bottom:10px}
+h3{font-size:17px;font-weight:700;margin:18px 0 5px}
+p{margin-bottom:10px}
+.drop::first-letter{font-size:38px}
+.carousel{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 14px;scrollbar-width:none}
+.carousel::-webkit-scrollbar{display:none}
+.carousel .card{flex:0 0 78%;max-width:340px;scroll-snap-align:start}
+@media(min-width:700px){.carousel .card{flex-basis:300px}}
+.card img{height:260px;cursor:zoom-in}
+.card .txt{padding:13px 15px}
+.card h3{font-size:16px}
+.card p{font-size:14px}
+.hint{font-size:13px;color:var(--muted);text-align:center;margin-top:-6px}
+.step{padding:16px}.step p{font-size:14px}
+details{padding:13px 16px}details p{font-size:15px}
+.cta{padding:28px 20px}.cta .phone{font-size:27px}
+.places{font-size:15px}
+#lightbox{position:fixed;inset:0;background:rgba(10,16,13,.94);display:none;align-items:center;justify-content:center;z-index:50;cursor:zoom-out}
+#lightbox.open{display:flex}
+#lightbox img{max-width:96vw;max-height:92vh;border-radius:12px}
 </style>
 </head>
 <body>
-<header><div class="wrap nav">
-<div class="logo">TAPIȚERIE GHERLA<small>Mai bine decât originalul</small></div>
-<nav class="tabs"><a href="#lucrari">Lucrări recente</a><a href="#categorii">Categorii</a><a href="#stofe">Stofe</a><a href="#contact">Contact</a><button class="themebtn" id="themebtn" aria-label="Schimbă tema">🌙 Întunecat</button></nav>
+<header><div class="wrap">
+<div class="toprow"><div class="logo">TAPIȚERIE GHERLA<small>Mai bine decât originalul</small></div>
+<button class="themebtn" id="themebtn" aria-label="Schimbă tema luminos / întunecat">🌙</button></div>
+<nav class="tabs"><a href="#lucrari">Lucrări recente</a><a href="#categorii">Categorii</a><a href="#stofe">Stofe</a><a href="#contact">Contact</a></nav>
 </div></header>
 
 <div class="wrap">
@@ -90,13 +128,14 @@ footer{padding:36px 0 90px;text-align:center;color:var(--muted);font-size:15px;b
 <section>
 <h2 id="lucrari">Lucrări recente din atelier</h2>
 <p>Fiecare lucrare e fotografiată așa cum iese din atelier, fără decoruri. Așa vezi exact ce primești.</p>
-<div class="grid">
+<div class="carousel" id="carousel">
 <div class="card"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6U8v2YIc2AxLazfpSocn4A5dRKaZJSp2mrA6eSvFZPG4cJau3-zuzAxOrv6wawakXAJRyirgLHY3kt3nfgtN-LafcPEjnmW-C6E3Ri8TVyY0H06F-t8kdSIdl6GFnqQjuUo68f38tfOwPK=w1000" alt="Detaliu fotoliu cu lemn sculptat și tapițerie crem"><div class="txt"><h3>Lemn sculptat, tapițerie crem</h3><p>Detaliile vechi merită păstrate și puse în valoare, nu acoperite.</p></div></div>
 <div class="card"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7V0lqtOACtmCIFsIxjakcF_Sj-6FMnOekCSzOzAmWVWIEwGAoiCNznVpuR2HQZN6i43gulGQLfqUm14hnIpTq_-HRWM8EDw-dvsc5JAjJSzrXl5DxpThU9b9IsAgVxb2dK255QM5-6500=w1000" alt="Fotoliu retapițat gri-albastru cu cadru alb"><div class="txt"><h3>Fotoliu gri-albastru</h3><p>Cadru vopsit alb, tapițerie nouă, nasturi îmbrăcați manual.</p></div></div>
 <div class="card"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6tnFCkVjjkYjVdLUL97IV3VV7Xh00LoVBWgQwy3Jtr7McxZzP_pcblf7ybIxR-HzffmzSbj_vANxgyXJgaYXt0brTFfJ7LKZppymz0-YKja7v0w2ju9253_KygoLQDGqrWf9L95hSI3ZGi=w1000" alt="Fotoliu clasic retapițat în stofă albă, cu lemn sculptat"><div class="txt"><h3>Fotoliu clasic, stofă albă</h3><p>Lemn sculptat păstrat, tapițerie nouă, lumină în toată camera.</p></div></div>
 <div class="card"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7XPpFg2o_tyW5zhLQTQ463xnCB1N7O2SRTUzIJb818wcLnbjCZurNwSXY4FWCyTrG6NqPOFattGawDUr9la46dHUEi2fUh2IrDAlA_DDHiTnAKXIKcK3r80PGtt2uN8r-EcHGaGNBaXUdp=w1000" alt="Canapea retapițată în stofă deschisă la culoare"><div class="txt"><h3>Canapea deschisă la culoare</h3><p>Stofă nouă, burete nou, aceeași canapea dragă familiei.</p></div></div>
 <div class="card"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4sUQZTS3JiWJlfdbezet-WH0qUwgDqayBkqtkGNkbIEenD4yBuSug-H6SgGTZKrRV51-Mr66K4dK3ijkBT3_-WhpmxjO7csvHXdegRtDO6fHd18MxTXvPycDMLVWrLuQNv6u7a3au0tHwa=w1000" alt="Șa de scuter retapițată în imitație de piele neagră"><div class="txt"><h3>Șaua de scuter</h3><p>Cu o șa ca aceasta a început totul, acum aproape 20 de ani.</p></div></div>
 </div>
+<div class="hint">← glisează pentru mai multe lucrări · atinge o poză ca să o mărești →</div>
 </section>
 
 <section>
@@ -157,8 +196,12 @@ footer{padding:36px 0 90px;text-align:center;color:var(--muted);font-size:15px;b
 
 <footer>Tapițerie Gherla · Strada Plugarilor 1, Gherla · Tel. 0770.148.119<br>Mai bine decât originalul.</footer>
 <div class="floatbar"><a class="wa" href="https://wa.me/c/40779229770" target="_blank" rel="noopener">💬 WhatsApp</a><a class="tel" href="tel:+40770148119">📞 Telefon</a></div>
+<div id="lightbox"><img alt="Poză mărită"></div>
 <script>
-(function(){var b=document.getElementById('themebtn');function set(t){document.documentElement.setAttribute('data-theme',t);b.textContent=t==='dark'?'☀️ Luminos':'🌙 Întunecat';try{localStorage.setItem('tg-theme',t)}catch(e){}}
+(function(){var lb=document.getElementById("lightbox"),li=lb.querySelector("img");document.querySelectorAll(".card img,.hero img").forEach(function(im){im.addEventListener("click",function(){li.src=im.src.replace("=w1000","=w1600");lb.classList.add("open")})});lb.addEventListener("click",function(){lb.classList.remove("open")});})();
+</script>
+<script>
+(function(){var b=document.getElementById('themebtn');function set(t){document.documentElement.setAttribute('data-theme',t);b.textContent=t==='dark'?'☀️':'🌙';try{localStorage.setItem('tg-theme',t)}catch(e){}}
 var saved=null;try{saved=localStorage.getItem('tg-theme')}catch(e){}
 set(saved||(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'));
 b.addEventListener('click',function(){set(document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark')});})();
