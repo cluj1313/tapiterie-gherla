@@ -13,21 +13,21 @@
 {"@context":"https://schema.org","@type":"LocalBusiness","name":"Tapițerie Gherla","description":"Atelier de tapițerie în Gherla. Retapițare canapele, fotolii, scaune, banchete, paturi tapițate și taburete, mai bine decât originalul.","telephone":"+40770148119","address":{"@type":"PostalAddress","streetAddress":"Strada Plugarilor 1","addressLocality":"Gherla","addressRegion":"Cluj","postalCode":"405300","addressCountry":"RO"},"geo":{"@type":"GeoCoordinates","latitude":47.03353189,"longitude":23.91302836},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"10:00","closes":"20:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"12:00","closes":"16:30"}],"areaServed":["Gherla","Dej","Cluj-Napoca","Mintiu Gherlii","Fizeșu Gherlii","Bunești","Nima","Sic","Bonț","Nicula","Săcălaia","Țaga","Sucutard","Geaca","Iclod","Livada","Bonțida","Jucu"],"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"8"},"slogan":"Mai bine decât originalul"}
 </script>
 <style>
-:root{--cream:#faf5ec;--paper:#fffdf8;--ink:#3b2f25;--muted:#7a6a58;--accent:#8a5a2b;--accent2:#b07d3c;--green:#5c6b3c;--line:#e7dcc8}
+:root{--cream:#f4f7f2;--paper:#ffffff;--ink:#22332c;--muted:#5d7268;--accent:#2f5d50;--accent2:#3e7d6b;--green:#2f5d50;--line:#d8e4da}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,'Times New Roman',serif;background:var(--cream);color:var(--ink);line-height:1.75;font-size:18px}
 a{color:var(--accent)}
 .wrap{max-width:880px;margin:0 auto;padding:0 20px}
-header{position:sticky;top:0;background:rgba(250,245,236,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);z-index:10}
+header{position:sticky;top:0;background:rgba(244,247,242,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);z-index:10}
 .nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:12px;flex-wrap:wrap}
 .logo{font-size:22px;font-weight:bold;letter-spacing:.5px}
 .logo small{display:block;font-size:12px;color:var(--muted);font-style:italic;font-weight:normal}
-.call{background:var(--accent);color:#fff;text-decoration:none;padding:10px 18px;border-radius:999px;font-family:Arial,sans-serif;font-size:15px;font-weight:bold}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;font-family:Arial,sans-serif}.tabs a{text-decoration:none;color:var(--accent);font-size:15px;font-weight:bold;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--paper)}
 .hero{padding:56px 0 30px;text-align:center}
 .hero h1{font-size:42px;line-height:1.2;margin-bottom:14px}
 .hero p{font-size:20px;color:var(--muted);max-width:640px;margin:0 auto 22px}
 .stars{font-size:20px;color:var(--accent2)}
-.hero img{width:100%;max-height:560px;object-fit:cover;object-position:center 30%;border-radius:18px;margin-top:28px;box-shadow:0 18px 40px rgba(59,47,37,.18)}
+.hero img{width:100%;max-height:560px;object-fit:cover;object-position:center 30%;border-radius:18px;margin-top:28px;box-shadow:0 18px 40px rgba(34,51,44,.18)}
 .caption{font-size:14px;color:var(--muted);font-style:italic;margin-top:10px}
 section{padding:42px 0;border-top:1px solid var(--line)}
 h2{font-size:32px;margin-bottom:16px;line-height:1.3}
@@ -52,14 +52,14 @@ details p{margin-top:10px;color:var(--muted);font-size:17px}
 .cta{text-align:center;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:40px 24px}
 .cta .phone{font-size:34px;font-weight:bold;text-decoration:none;display:block;margin:10px 0}
 footer{padding:36px 0 90px;text-align:center;color:var(--muted);font-size:15px;border-top:1px solid var(--line)}
-.floatcall{position:fixed;left:16px;right:16px;bottom:16px;background:var(--accent);color:#fff;text-align:center;text-decoration:none;padding:16px;border-radius:999px;font-family:Arial,sans-serif;font-weight:bold;font-size:17px;box-shadow:0 10px 24px rgba(59,47,37,.3)}
-@media(min-width:700px){.floatcall{display:none}}
+.floatbar{position:fixed;left:16px;right:16px;bottom:16px;display:flex;gap:10px}.floatbar a{flex:1;color:#fff;text-align:center;text-decoration:none;padding:16px;border-radius:999px;font-family:Arial,sans-serif;font-weight:bold;font-size:17px;box-shadow:0 10px 24px rgba(34,51,44,.3)}.floatbar .wa{background:#25d366}.floatbar .tel{background:var(--accent)}
+@media(min-width:700px){.floatbar{left:auto;right:24px;width:380px}}
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
 <div class="logo">TAPIȚERIE GHERLA<small>Mai bine decât originalul</small></div>
-<a class="call" href="tel:+40770148119">📞 0770.148.119</a>
+<nav class="tabs"><a href="#lucrari">Lucrări recente</a><a href="#categorii">Categorii</a><a href="#stofe">Stofe</a><a href="#contact">Contact</a></nav>
 </div></header>
 
 <div class="wrap">
@@ -80,20 +80,19 @@ footer{padding:36px 0 90px;text-align:center;color:var(--muted);font-size:15px;b
 </section>
 
 <section>
-<h2>Lucrări recente din atelier</h2>
+<h2 id="lucrari">Lucrări recente din atelier</h2>
 <p>Fiecare lucrare e fotografiată așa cum iese din atelier, fără decoruri. Așa vezi exact ce primești.</p>
 <div class="grid">
 <div class="card"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6U8v2YIc2AxLazfpSocn4A5dRKaZJSp2mrA6eSvFZPG4cJau3-zuzAxOrv6wawakXAJRyirgLHY3kt3nfgtN-LafcPEjnmW-C6E3Ri8TVyY0H06F-t8kdSIdl6GFnqQjuUo68f38tfOwPK=w1000" alt="Detaliu fotoliu cu lemn sculptat și tapițerie crem"><div class="txt"><h3>Lemn sculptat, tapițerie crem</h3><p>Detaliile vechi merită păstrate și puse în valoare, nu acoperite.</p></div></div>
 <div class="card"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7V0lqtOACtmCIFsIxjakcF_Sj-6FMnOekCSzOzAmWVWIEwGAoiCNznVpuR2HQZN6i43gulGQLfqUm14hnIpTq_-HRWM8EDw-dvsc5JAjJSzrXl5DxpThU9b9IsAgVxb2dK255QM5-6500=w1000" alt="Fotoliu retapițat gri-albastru cu cadru alb"><div class="txt"><h3>Fotoliu gri-albastru</h3><p>Cadru vopsit alb, tapițerie nouă, nasturi îmbrăcați manual.</p></div></div>
-<div class="card"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5U69Rlcr1bUeCRX4vgNdkCMHFRCVMbuEOpktDCcmFqg0NiWTwhq7QGkafRciwt8Np4RU4DIqPDxyxYqwPVBHv5B815aT-9zIyHb3dDACWz13mMKutt7XjGrWT4DPf5aGZ9yGQSFbEIjwV-=w1000" alt="Fotoliu din piele maro retapițat"><div class="txt"><h3>Fotoliu din piele maro</h3><p>Pielea bună, lucrată corect, ține zeci de ani.</p></div></div>
-<div class="card"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6an3bX5fZce9xoCjbjmobKfXGKshg9yT8BsYHrYHzQRBQy3iLA65LpmD28lqmHwOuyqtb_tUdbnJLNcRO2cQ4ZGYkTzjx0ups04_vwGy_vQWrimrTlzX06TOJnIe3uCT1qXat7NhCc5g0p=w1000" alt="Scaun de bucătărie retapițat gri"><div class="txt"><h3>Scaun de bucătărie</h3><p>Și piesele de zi cu zi merită confort adevărat.</p></div></div>
+<div class="card"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6tnFCkVjjkYjVdLUL97IV3VV7Xh00LoVBWgQwy3Jtr7McxZzP_pcblf7ybIxR-HzffmzSbj_vANxgyXJgaYXt0brTFfJ7LKZppymz0-YKja7v0w2ju9253_KygoLQDGqrWf9L95hSI3ZGi=w1000" alt="Fotoliu clasic retapițat în stofă albă, cu lemn sculptat"><div class="txt"><h3>Fotoliu clasic, stofă albă</h3><p>Lemn sculptat păstrat, tapițerie nouă, lumină în toată camera.</p></div></div>
 <div class="card"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7XPpFg2o_tyW5zhLQTQ463xnCB1N7O2SRTUzIJb818wcLnbjCZurNwSXY4FWCyTrG6NqPOFattGawDUr9la46dHUEi2fUh2IrDAlA_DDHiTnAKXIKcK3r80PGtt2uN8r-EcHGaGNBaXUdp=w1000" alt="Canapea retapițată în stofă deschisă la culoare"><div class="txt"><h3>Canapea deschisă la culoare</h3><p>Stofă nouă, burete nou, aceeași canapea dragă familiei.</p></div></div>
 <div class="card"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4sUQZTS3JiWJlfdbezet-WH0qUwgDqayBkqtkGNkbIEenD4yBuSug-H6SgGTZKrRV51-Mr66K4dK3ijkBT3_-WhpmxjO7csvHXdegRtDO6fHd18MxTXvPycDMLVWrLuQNv6u7a3au0tHwa=w1000" alt="Șa de scuter retapițată în imitație de piele neagră"><div class="txt"><h3>Șaua de scuter</h3><p>Cu o șa ca aceasta a început totul, acum aproape 20 de ani.</p></div></div>
 </div>
 </section>
 
 <section>
-<h2>Ce retapițăm</h2>
+<h2 id="categorii">Categorii — ce retapițăm</h2>
 <h3>Canapele și colțare</h3>
 <p>Canapeaua e inima casei. O desfacem complet, verificăm cadrul de lemn, schimbăm buretele și chingile uzate, apoi o îmbrăcăm în materialul ales de tine din mostrare. Rezultatul: o canapea care arată ca nouă, dar rămâne a ta — cu dimensiunile și confortul cu care ești obișnuit.</p>
 <h3>Fotolii, inclusiv cele vechi, cu lemn sculptat</h3>
@@ -117,6 +116,12 @@ footer{padding:36px 0 90px;text-align:center;color:var(--muted);font-size:15px;b
 </section>
 
 <section>
+<h2 id="stofe">Stofe și materiale</h2>
+<p>Materialul face jumătate din lucrare. De aceea, la atelier, mostrarele stau pe masă și le răsfoim împreună, fără grabă: stofe rezistente pentru canapele de zi cu zi, catifele moi pentru fotoliile de suflet, imitație de piele ușor de șters pentru scaune și banchete, piele pentru piesele care trebuie să țină o viață.</p>
+<p>Îți explicăm diferențele pe înțelesul tuturor — ce se curăță ușor, ce ține la animale de companie, ce culori luminează camera și ce se potrivește cu mobila pe care o ai deja. Alegerea e a ta, noi te ajutăm să o faci liniștit.</p>
+</section>
+
+<section>
 <h2>Întrebări frecvente</h2>
 <details><summary>Cât costă retapițarea unei canapele?</summary><p>Prețul depinde de dimensiune, model, starea cadrului și materialul ales. Cel mai corect: trimite-ne o poză sau vino la atelier, îți arătăm mostrarele și îți spunem prețul exact înainte să începem, fără surprize.</p></details>
 <details><summary>Merită retapițată sau mai bine cumpăr una nouă?</summary><p>Dacă cadrul e bun, retapițarea iese de obicei mai bine decât o canapea nouă de același preț: păstrezi o structură solidă și alegi tu materialul și culoarea. Mobilierul vechi, bine făcut, merită aproape întotdeauna o a doua viață.</p></details>
@@ -127,7 +132,7 @@ footer{padding:36px 0 90px;text-align:center;color:var(--muted);font-size:15px;b
 </section>
 
 <section>
-<h2>Unde ne găsești</h2>
+<h2 id="contact">Contact — unde ne găsești</h2>
 <p class="places">Atelierul e în <strong>Gherla, Strada Plugarilor 1</strong>, județul Cluj. Program: luni–vineri 10:00–20:00, sâmbătă 12:00–16:30.</p>
 <p class="places">Clienții noștri vin din Gherla · Dej · Cluj și din Mintiu, Fizeș, Bunești, Nima, Sic, Bonț, Nicula, Săcălaia, Țaga, Sucutard, Lac, Geaca, Iclod, Livada, Bonțida, Jucu... și altele.</p>
 </section>
@@ -143,6 +148,6 @@ footer{padding:36px 0 90px;text-align:center;color:var(--muted);font-size:15px;b
 </div>
 
 <footer>Tapițerie Gherla · Strada Plugarilor 1, Gherla · Tel. 0770.148.119<br>Mai bine decât originalul.</footer>
-<a class="floatcall" href="tel:+40770148119">📞 Sună acum: 0770.148.119</a>
+<div class="floatbar"><a class="wa" href="https://wa.me/c/40779229770" target="_blank" rel="noopener">💬 WhatsApp</a><a class="tel" href="tel:+40770148119">📞 Telefon</a></div>
 </body>
 </html>
