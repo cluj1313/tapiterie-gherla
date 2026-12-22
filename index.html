@@ -7,7 +7,10 @@
 <meta name="description" content="Atelier de tapițerie în Gherla, cu aproape 20 de ani de experiență. Retapițare canapele, fotolii, scaune, banchete de bucătărie, paturi și taburete în Gherla, Dej, Cluj și împrejurimi. Tel. 0770.148.119">
 <meta property="og:title" content="Tapițerie Gherla — Mai bine decât originalul">
 <meta property="og:description" content="Retapițăm orice tip de mobilier în Gherla și împrejurimi. Aproape 20 de ani de meserie, 5,0 stele pe Google. Tel. 0770.148.119">
-<meta property="og:image" content="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5TRQ3jC_SbSfMHXIVycHHdTAMAkARZm1t0RqrLA8iNPurW6X9BUyyR8caxZTjHUa9xoDYPwLuG_pePnzIUwcZ_eO2Wd76rMEkEwAo9Dn08V6CD6k-GGEC7DYitFPJhVxM3tUz1DTZDUPIA=w1000">
+<meta property="og:image" content="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5TRQ3jC_SbSfMHXIVycHHdTAMAkARZm1t0RqrLA8iNPurW6X9BUyyR8caxZTjHUa9xoDYPwLuG_pePnzIUwcZ_eO2Wd76rMEkEwAo9Dn08V6CD6k-GGEC7DYitFPJhVxM3tUz1DTZDUPIA=w1200">
+<meta property="og:url" content="https://cluj1313.github.io/tapiterie-gherla/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5TRQ3jC_SbSfMHXIVycHHdTAMAkARZm1t0RqrLA8iNPurW6X9BUyyR8caxZTjHUa9xoDYPwLuG_pePnzIUwcZ_eO2Wd76rMEkEwAo9Dn08V6CD6k-GGEC7DYitFPJhVxM3tUz1DTZDUPIA=w1200">
 <meta property="og:type" content="website">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"LocalBusiness","name":"Tapițerie Gherla","description":"Atelier de tapițerie în Gherla. Retapițare canapele, fotolii, scaune, banchete, paturi tapițate și taburete, mai bine decât originalul.","telephone":"+40770148119","address":{"@type":"PostalAddress","streetAddress":"Strada Plugarilor 1","addressLocality":"Gherla","addressRegion":"Cluj","postalCode":"405300","addressCountry":"RO"},"geo":{"@type":"GeoCoordinates","latitude":47.03353189,"longitude":23.91302836},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"10:00","closes":"20:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"12:00","closes":"16:30"}],"areaServed":["Gherla","Dej","Cluj-Napoca","Mintiu Gherlii","Fizeșu Gherlii","Bunești","Nima","Sic","Bonț","Nicula","Săcălaia","Țaga","Sucutard","Geaca","Iclod","Livada","Bonțida","Jucu"],"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"8"},"slogan":"Mai bine decât originalul"}
@@ -15,7 +18,12 @@
 <style>
 :root{--cream:#f4f7f2;--paper:#ffffff;--ink:#22332c;--muted:#5d7268;--accent:#2f5d50;--accent2:#3e7d6b;--green:#2f5d50;--line:#d8e4da}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Georgia,'Times New Roman',serif;background:var(--cream);color:var(--ink);line-height:1.75;font-size:18px}
+body{font-family:Georgia,'Times New Roman',serif;background:linear-gradient(180deg,#eef4ec 0%,var(--cream) 320px,#e9f0e7 100%);color:var(--ink);line-height:1.75;font-size:18px;transition:background .3s,color .3s}
+html[data-theme="dark"]{--cream:#16211c;--paper:#1f2d26;--ink:#e8f0ea;--muted:#a7bcb0;--accent:#7fc4a8;--accent2:#9fd3bc;--line:#33473c}
+html[data-theme="dark"] body{background:linear-gradient(180deg,#101915 0%,var(--cream) 320px,#0d1411 100%)}
+html[data-theme="dark"] header{background:rgba(22,33,28,.96)}
+html[data-theme="dark"] .floatbar .tel{background:#2f5d50;color:#fff}
+.themebtn{border:1px solid var(--line);background:var(--paper);color:var(--accent);border-radius:999px;padding:8px 12px;font-size:15px;cursor:pointer;font-family:Arial,sans-serif;font-weight:bold}
 a{color:var(--accent)}
 .wrap{max-width:880px;margin:0 auto;padding:0 20px}
 header{position:sticky;top:0;background:rgba(244,247,242,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);z-index:10}
@@ -59,7 +67,7 @@ footer{padding:36px 0 90px;text-align:center;color:var(--muted);font-size:15px;b
 <body>
 <header><div class="wrap nav">
 <div class="logo">TAPIȚERIE GHERLA<small>Mai bine decât originalul</small></div>
-<nav class="tabs"><a href="#lucrari">Lucrări recente</a><a href="#categorii">Categorii</a><a href="#stofe">Stofe</a><a href="#contact">Contact</a></nav>
+<nav class="tabs"><a href="#lucrari">Lucrări recente</a><a href="#categorii">Categorii</a><a href="#stofe">Stofe</a><a href="#contact">Contact</a><button class="themebtn" id="themebtn" aria-label="Schimbă tema">🌙 Întunecat</button></nav>
 </div></header>
 
 <div class="wrap">
@@ -149,5 +157,11 @@ footer{padding:36px 0 90px;text-align:center;color:var(--muted);font-size:15px;b
 
 <footer>Tapițerie Gherla · Strada Plugarilor 1, Gherla · Tel. 0770.148.119<br>Mai bine decât originalul.</footer>
 <div class="floatbar"><a class="wa" href="https://wa.me/c/40779229770" target="_blank" rel="noopener">💬 WhatsApp</a><a class="tel" href="tel:+40770148119">📞 Telefon</a></div>
+<script>
+(function(){var b=document.getElementById('themebtn');function set(t){document.documentElement.setAttribute('data-theme',t);b.textContent=t==='dark'?'☀️ Luminos':'🌙 Întunecat';try{localStorage.setItem('tg-theme',t)}catch(e){}}
+var saved=null;try{saved=localStorage.getItem('tg-theme')}catch(e){}
+set(saved||(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'));
+b.addEventListener('click',function(){set(document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark')});})();
+</script>
 </body>
 </html>
