@@ -2,713 +2,147 @@
 <html lang="ro">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>Tapiterie Gherla</title>
-<meta name="theme-color" content="#c9a227">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="Tapiterie Gherla">
-<link rel="manifest" href="manifest.json">
-<link rel="apple-touch-icon" href="icon-192.png">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tapițerie Gherla — Retapițăm orice tip de mobilier, mai bine decât originalul</title>
+<meta name="description" content="Atelier de tapițerie în Gherla, cu aproape 20 de ani de experiență. Retapițare canapele, fotolii, scaune, banchete de bucătărie, paturi și taburete în Gherla, Dej, Cluj și împrejurimi. Tel. 0770.148.119">
+<meta property="og:title" content="Tapițerie Gherla — Mai bine decât originalul">
+<meta property="og:description" content="Retapițăm orice tip de mobilier în Gherla și împrejurimi. Aproape 20 de ani de meserie, 5,0 stele pe Google. Tel. 0770.148.119">
+<meta property="og:image" content="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5TRQ3jC_SbSfMHXIVycHHdTAMAkARZm1t0RqrLA8iNPurW6X9BUyyR8caxZTjHUa9xoDYPwLuG_pePnzIUwcZ_eO2Wd76rMEkEwAo9Dn08V6CD6k-GGEC7DYitFPJhVxM3tUz1DTZDUPIA=w1000">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Tapițerie Gherla","description":"Atelier de tapițerie în Gherla. Retapițare canapele, fotolii, scaune, banchete, paturi tapițate și taburete, mai bine decât originalul.","telephone":"+40770148119","address":{"@type":"PostalAddress","streetAddress":"Strada Plugarilor 1","addressLocality":"Gherla","addressRegion":"Cluj","postalCode":"405300","addressCountry":"RO"},"geo":{"@type":"GeoCoordinates","latitude":47.03353189,"longitude":23.91302836},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"10:00","closes":"20:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"12:00","closes":"16:30"}],"areaServed":["Gherla","Dej","Cluj-Napoca","Mintiu Gherlii","Fizeșu Gherlii","Bunești","Nima","Sic","Bonț","Nicula","Săcălaia","Țaga","Sucutard","Geaca","Iclod","Livada","Bonțida","Jucu"],"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"8"},"slogan":"Mai bine decât originalul"}
+</script>
 <style>
-:root {
-  --accent: #c9a227;
-  --bg: #f8f8f8;
-  --card: #ffffff;
-  --text: #1f1f1f;
-  --muted: #777777;
-  --border: #e5e5e5;
-}
-[data-theme="dark"] {
-  --accent: #d4af37;
-  --bg: #121212;
-  --card: #1e1e1e;
-  --text: #f5f5f5;
-  --muted: #aaaaaa;
-  --border: #333333;
-}
-* { box-sizing: border-box; margin: 0; padding: 0; }
-body { font-family: 'Inter', system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; padding-bottom: 175px; }
-body.font-small { font-size: 14px; }
-body.font-normal { font-size: 16px; }
-body.font-large { font-size: 18px; }
-body.font-xlarge { font-size: 20px; }
-
-header {
-  background: var(--card);
-  color: var(--text);
-  padding: 0.55rem 0.9rem 0.4rem;
-  position: sticky; top: 0; z-index: 100;
-  display: flex; justify-content: space-between; align-items: center;
-  border-bottom: 1px solid var(--border);
-}
-.logo-wrap { text-align: left; }
-.logo { font-family: 'Playfair Display', serif; font-size: 1.35rem; font-weight: 700; line-height: 1.1; }
-.logo span { color: var(--accent); }
-.tagline { font-size: 0.72rem; color: var(--muted); font-weight: 500; margin-top: 1px; letter-spacing: 0.2px; }
-.header-actions { display: flex; gap: 0.35rem; }
-.header-btn {
-  background: transparent; color: var(--accent); border: 1px solid var(--accent);
-  padding: 0.3rem 0.65rem; border-radius: 18px; font-size: 0.78rem; font-weight: 600; min-height: 30px;
-}
-
-.tabs-bar {
-  background: var(--card); border-bottom: 1px solid var(--border);
-  position: sticky; top: 62px; z-index: 90;
-  overflow-x: auto; white-space: nowrap; padding: 0.3rem 0.45rem; display: flex; gap: 0.25rem;
-}
-.tab-btn {
-  padding: 0.35rem 0.75rem; border: none; background: transparent; border-radius: 18px;
-  color: var(--muted); font-weight: 500; font-size: 0.82rem; min-height: 32px;
-}
-.tab-btn.active { background: var(--accent); color: #111; }
-
-.works { padding: 0.65rem; }
-.work-item { background: var(--card); border: 1px solid var(--border); border-radius: 10px; margin-bottom: 0.55rem; overflow: hidden; }
-.work-title { 
-  padding: 0.55rem 0.7rem; font-weight: 600; cursor: pointer; 
-  display: flex; align-items: center; gap: 0.65rem; 
-}
-.work-thumb { 
-  width: 52px; height: 52px; border-radius: 8px; object-fit: cover; 
-  flex-shrink: 0; background: #eee; border: 1px solid var(--border);
-}
-.work-title-text { flex: 1; display: flex; justify-content: space-between; align-items: center; min-width: 0; }
-.work-title-text span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.work-title small { color: var(--muted); font-weight: 400; font-size: 0.72rem; flex-shrink: 0; margin-left: 0.4rem; }
-.work-content { display: none; padding: 0 0.85rem 0.85rem; }
-.work-item.open .work-content { display: block; }
-
-.carousel { position: relative; height: 220px; background: #f0f0f0; border-radius: 10px; overflow: hidden; margin: 0.5rem 0; }
-.carousel img { width: 100%; height: 100%; object-fit: cover; display: none; cursor: pointer; }
-.carousel img.active { display: block; }
-.car-nav {
-  position: absolute; top: 50%; transform: translateY(-50%);
-  background: rgba(255,255,255,0.93); border: none; width: 32px; height: 32px;
-  border-radius: 50%; font-size: 1rem; color: #333; box-shadow: 0 1px 3px rgba(0,0,0,0.18);
-}
-.car-nav.prev { left: 5px; }
-.car-nav.next { right: 5px; }
-
-.work-desc { font-size: 0.88rem; margin: 0.45rem 0; }
-.work-cta { display: flex; gap: 0.4rem; margin-top: 0.45rem; }
-.work-cta a {
-  flex: 1; text-align: center; padding: 0.55rem; border-radius: 18px; font-weight: 600; font-size: 0.82rem;
-  min-height: 38px; display: flex; align-items: center; justify-content: center;
-}
-.cta-phone { background: var(--accent); color: #111; }
-.cta-wa { background: #25D366; color: white; }
-
-.locations {
-  position: fixed; bottom: 68px; left: 0; right: 0;
-  text-align: center; padding: 0.55rem 0.7rem 0.4rem;
-  font-size: 0.8rem; color: var(--muted); line-height: 1.4;
-  background: var(--bg); z-index: 190;
-}
-.locations strong { color: var(--text); font-weight: 600; }
-
-.bottom-bar {
-  position: fixed; bottom: 0; left: 0; right: 0; background: #ffffff;
-  display: flex; justify-content: space-around; align-items: center;
-  padding: 0.5rem 0.4rem 0.55rem; z-index: 200;
-  border-top: 1px solid #eee;
-}
-.bottom-bar a { 
-  text-align: center; flex: 1; padding: 0.1rem; display: flex; justify-content: center; align-items: center;
-  text-decoration: none;
-}
-.bottom-bar a span { font-size: 1.7rem; line-height: 1; }
-.bottom-bar svg { display: block; }
-
-#settings, #editor {
-  position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: var(--bg); z-index: 300;
-  overflow-y: auto; padding: 0.9rem; display: none;
-}
-#settings.show, #editor.show { display: block; }
-.settings-group { margin-bottom: 0.9rem; }
-.settings-group label { display: block; margin-bottom: 0.25rem; font-weight: 600; font-size: 0.85rem; }
-input, select, textarea { width: 100%; padding: 0.5rem; border: 1px solid var(--border); border-radius: 8px; background: var(--card); color: var(--text); }
-.btn-row { display: flex; gap: 0.45rem; margin-top: 0.9rem; }
-.btn { padding: 0.6rem 0.9rem; border: none; border-radius: 18px; font-weight: 600; min-height: 40px; }
-.btn-primary { background: var(--accent); color: #111; flex: 1; }
-.btn-secondary { background: var(--border); color: var(--text); flex: 1; }
-.btn-danger { background: #c62828; color: white; width: 100%; margin-top: 0.6rem; }
-
-.photo-list { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.4rem 0; min-height: 70px; }
-.photo-item { width: 70px; height: 70px; position: relative; border-radius: 6px; overflow: hidden; border: 1px solid var(--border); cursor: grab; }
-.photo-item img { width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
-.photo-item .del { position: absolute; top: 1px; right: 1px; background: #c62828; color: white; border: none; border-radius: 50%; width: 18px; height: 18px; font-size: 12px; line-height: 16px; z-index: 2; }
-.photo-item.dragging { opacity: 0.5; }
-
-#lightbox {
-  position: fixed; top: 0; left: 0; right: 0; bottom: 0;
-  background: rgba(0,0,0,0.94); z-index: 400;
-  display: none; align-items: center; justify-content: center;
-  touch-action: pan-y;
-}
-#lightbox.show { display: flex; }
-#lightbox img { max-width: 96%; max-height: 92%; object-fit: contain; border-radius: 6px; }
-#lightbox .close-lb { position: absolute; top: 10px; right: 14px; color: white; font-size: 2.2rem; background: none; border: none; z-index: 2; }
-#lightbox .lb-nav { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(255,255,255,0.25); border: none; width: 44px; height: 44px; border-radius: 50%; color: white; font-size: 1.6rem; }
-#lightbox .lb-prev { left: 10px; }
-#lightbox .lb-next { right: 10px; }
+:root{--cream:#faf5ec;--paper:#fffdf8;--ink:#3b2f25;--muted:#7a6a58;--accent:#8a5a2b;--accent2:#b07d3c;--green:#5c6b3c;--line:#e7dcc8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,'Times New Roman',serif;background:var(--cream);color:var(--ink);line-height:1.75;font-size:18px}
+a{color:var(--accent)}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;background:rgba(250,245,236,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);z-index:10}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:12px;flex-wrap:wrap}
+.logo{font-size:22px;font-weight:bold;letter-spacing:.5px}
+.logo small{display:block;font-size:12px;color:var(--muted);font-style:italic;font-weight:normal}
+.call{background:var(--accent);color:#fff;text-decoration:none;padding:10px 18px;border-radius:999px;font-family:Arial,sans-serif;font-size:15px;font-weight:bold}
+.hero{padding:56px 0 30px;text-align:center}
+.hero h1{font-size:42px;line-height:1.2;margin-bottom:14px}
+.hero p{font-size:20px;color:var(--muted);max-width:640px;margin:0 auto 22px}
+.stars{font-size:20px;color:var(--accent2)}
+.hero img{width:100%;max-height:560px;object-fit:cover;object-position:center 30%;border-radius:18px;margin-top:28px;box-shadow:0 18px 40px rgba(59,47,37,.18)}
+.caption{font-size:14px;color:var(--muted);font-style:italic;margin-top:10px}
+section{padding:42px 0;border-top:1px solid var(--line)}
+h2{font-size:32px;margin-bottom:16px;line-height:1.3}
+h3{font-size:22px;margin:24px 0 8px}
+p{margin-bottom:14px}
+.drop::first-letter{font-size:52px;float:left;line-height:.9;padding:4px 10px 0 0;color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.card img{width:100%;height:300px;object-fit:cover;object-position:center 25%;display:block}
+.card .txt{padding:16px 18px}
+.card h3{margin:0 0 6px;font-size:20px}
+.card p{font-size:16px;color:var(--muted);margin:0}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-top:20px}
+.step{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px}
+.step b{color:var(--accent);font-size:15px;font-family:Arial,sans-serif;letter-spacing:1px}
+.step h3{margin:6px 0}
+.step p{font-size:16px;color:var(--muted);margin:0}
+.places{font-size:17px;color:var(--muted)}
+details{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:12px}
+summary{font-weight:bold;cursor:pointer}
+details p{margin-top:10px;color:var(--muted);font-size:17px}
+.cta{text-align:center;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:40px 24px}
+.cta .phone{font-size:34px;font-weight:bold;text-decoration:none;display:block;margin:10px 0}
+footer{padding:36px 0 90px;text-align:center;color:var(--muted);font-size:15px;border-top:1px solid var(--line)}
+.floatcall{position:fixed;left:16px;right:16px;bottom:16px;background:var(--accent);color:#fff;text-align:center;text-decoration:none;padding:16px;border-radius:999px;font-family:Arial,sans-serif;font-weight:bold;font-size:17px;box-shadow:0 10px 24px rgba(59,47,37,.3)}
+@media(min-width:700px){.floatcall{display:none}}
 </style>
 </head>
 <body>
-<header>
-  <div class="logo-wrap">
-    <div class="logo">Tapiterie <span>Gherla</span></div>
-    <div class="tagline">Mai Bine Decât Originalul</div>
-  </div>
-  <div class="header-actions">
-    <button class="header-btn" onclick="openSettings()">Setări</button>
-    <button class="header-btn" onclick="openBackup()">Backup</button>
-    <button class="header-btn" onclick="toggleEdit()">Edit</button>
-  </div>
-</header>
+<header><div class="wrap nav">
+<div class="logo">TAPIȚERIE GHERLA<small>Mai bine decât originalul</small></div>
+<a class="call" href="tel:+40770148119">📞 0770.148.119</a>
+</div></header>
 
-<div class="tabs-bar" id="tabsBar"></div>
-<div class="works" id="worksContainer"></div>
-
-<div class="locations">
-  Retapițări în <strong>Gherla · Dej · Cluj-Napoca</strong><br>
-  și toate satele din jurul orașului Gherla<br>
-  <a href="tel:0770148119" style="color:var(--accent); font-weight:600; text-decoration:none;">0770.148.119</a>
+<div class="wrap">
+<div class="hero">
+<h1>Nu arunca canapeaua.<br>Noi o facem mai bine decât originalul.</h1>
+<p>Retapițăm orice tip de mobilier în Gherla și împrejurimi — cu răbdare, cu mostrarele pe masă și cu timp să vorbim pe îndelete despre ce îți dorești.</p>
+<div class="stars">★★★★★ 5,0 pe Google · 812 fotografii cu lucrări</div>
+<img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5TRQ3jC_SbSfMHXIVycHHdTAMAkARZm1t0RqrLA8iNPurW6X9BUyyR8caxZTjHUa9xoDYPwLuG_pePnzIUwcZ_eO2Wd76rMEkEwAo9Dn08V6CD6k-GGEC7DYitFPJhVxM3tUz1DTZDUPIA=w1000" alt="Fotoliu clasic retapițat în catifea verde, cu lemn sculptat restaurat, la Tapițerie Gherla">
+<div class="caption">Un fotoliu vechi, readus la viață în atelierul nostru din Gherla.</div>
 </div>
 
-<div class="bottom-bar">
-  <a href="tel:0770148119" title="Telefon">
-    <span style="color:#111; font-size:1.7rem;">📞</span>
-  </a>
-  <a href="https://wa.me/40770148119" target="_blank" title="WhatsApp">
-    <svg width="28" height="28" viewBox="0 0 24 24" fill="#25D366" xmlns="http://www.w3.org/2000/svg">
-      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
-    </svg>
-  </a>
-  <a href="https://www.facebook.com/tapiterie.gherla" target="_blank" title="Facebook">
-    <svg width="28" height="28" viewBox="0 0 24 24" fill="#1877F2" xmlns="http://www.w3.org/2000/svg">
-      <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
-    </svg>
-  </a>
-  <a href="https://maps.app.goo.gl/U5unep8DvpiVQ66i6" target="_blank" title="Google Maps">
-    <span style="display:inline-flex; align-items:center; justify-content:center; width:36px; height:36px; border:1.5px solid #111; border-radius:50%;">
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="#EA4335" xmlns="http://www.w3.org/2000/svg">
-        <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
-      </svg>
-    </span>
-  </a>
+<section>
+<h2>Povestea mea</h2>
+<p class="drop">Fac tapițerie de aproape 20 de ani și am început din întâmplare, ajutând pe cineva să își retapițeze șaua de la un scuter. Cu doar un pistol de mână cumpărat din magazin și cu un metru liniar de imitație de piele am început aventura către minunata meserie de tapițerie.</p>
+<p>Noaptea învățam de pe YouTube, ziua puneam în aplicare. Timp de 7 ani mi-am îmbunătățit îndemânarea în străinătate, iar apoi totul a decurs de la sine.</p>
+<p>Azi, în atelierul din Gherla, fiecare piesă care intră pe ușă are o poveste: o canapea pe care s-a adunat familia ani de zile, un fotoliu moștenit de la bunici, scaunele din bucătăria unde se bea cafeaua dimineața. De aceea nu ne grăbim. Îți arăt mostrarele cât timp ai nevoie, îți explic fiecare variantă — stofă, catifea, piele sau imitație — și alegem împreună ce ți se potrivește ție și casei tale.</p>
+<p>Când vii la atelier, trecem de la „firmă și client” la oameni care vorbesc deschis. Așa iese lucrarea bună.</p>
+</section>
+
+<section>
+<h2>Lucrări recente din atelier</h2>
+<p>Fiecare lucrare e fotografiată așa cum iese din atelier, fără decoruri. Așa vezi exact ce primești.</p>
+<div class="grid">
+<div class="card"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6U8v2YIc2AxLazfpSocn4A5dRKaZJSp2mrA6eSvFZPG4cJau3-zuzAxOrv6wawakXAJRyirgLHY3kt3nfgtN-LafcPEjnmW-C6E3Ri8TVyY0H06F-t8kdSIdl6GFnqQjuUo68f38tfOwPK=w1000" alt="Detaliu fotoliu cu lemn sculptat și tapițerie crem"><div class="txt"><h3>Lemn sculptat, tapițerie crem</h3><p>Detaliile vechi merită păstrate și puse în valoare, nu acoperite.</p></div></div>
+<div class="card"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7V0lqtOACtmCIFsIxjakcF_Sj-6FMnOekCSzOzAmWVWIEwGAoiCNznVpuR2HQZN6i43gulGQLfqUm14hnIpTq_-HRWM8EDw-dvsc5JAjJSzrXl5DxpThU9b9IsAgVxb2dK255QM5-6500=w1000" alt="Fotoliu retapițat gri-albastru cu cadru alb"><div class="txt"><h3>Fotoliu gri-albastru</h3><p>Cadru vopsit alb, tapițerie nouă, nasturi îmbrăcați manual.</p></div></div>
+<div class="card"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5U69Rlcr1bUeCRX4vgNdkCMHFRCVMbuEOpktDCcmFqg0NiWTwhq7QGkafRciwt8Np4RU4DIqPDxyxYqwPVBHv5B815aT-9zIyHb3dDACWz13mMKutt7XjGrWT4DPf5aGZ9yGQSFbEIjwV-=w1000" alt="Fotoliu din piele maro retapițat"><div class="txt"><h3>Fotoliu din piele maro</h3><p>Pielea bună, lucrată corect, ține zeci de ani.</p></div></div>
+<div class="card"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6an3bX5fZce9xoCjbjmobKfXGKshg9yT8BsYHrYHzQRBQy3iLA65LpmD28lqmHwOuyqtb_tUdbnJLNcRO2cQ4ZGYkTzjx0ups04_vwGy_vQWrimrTlzX06TOJnIe3uCT1qXat7NhCc5g0p=w1000" alt="Scaun de bucătărie retapițat gri"><div class="txt"><h3>Scaun de bucătărie</h3><p>Și piesele de zi cu zi merită confort adevărat.</p></div></div>
+<div class="card"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7XPpFg2o_tyW5zhLQTQ463xnCB1N7O2SRTUzIJb818wcLnbjCZurNwSXY4FWCyTrG6NqPOFattGawDUr9la46dHUEi2fUh2IrDAlA_DDHiTnAKXIKcK3r80PGtt2uN8r-EcHGaGNBaXUdp=w1000" alt="Canapea retapițată în stofă deschisă la culoare"><div class="txt"><h3>Canapea deschisă la culoare</h3><p>Stofă nouă, burete nou, aceeași canapea dragă familiei.</p></div></div>
+<div class="card"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4sUQZTS3JiWJlfdbezet-WH0qUwgDqayBkqtkGNkbIEenD4yBuSug-H6SgGTZKrRV51-Mr66K4dK3ijkBT3_-WhpmxjO7csvHXdegRtDO6fHd18MxTXvPycDMLVWrLuQNv6u7a3au0tHwa=w1000" alt="Șa de scuter retapițată în imitație de piele neagră"><div class="txt"><h3>Șaua de scuter</h3><p>Cu o șa ca aceasta a început totul, acum aproape 20 de ani.</p></div></div>
+</div>
+</section>
+
+<section>
+<h2>Ce retapițăm</h2>
+<h3>Canapele și colțare</h3>
+<p>Canapeaua e inima casei. O desfacem complet, verificăm cadrul de lemn, schimbăm buretele și chingile uzate, apoi o îmbrăcăm în materialul ales de tine din mostrare. Rezultatul: o canapea care arată ca nouă, dar rămâne a ta — cu dimensiunile și confortul cu care ești obișnuit.</p>
+<h3>Fotolii, inclusiv cele vechi, cu lemn sculptat</h3>
+<p>Fotoliile clasice, cu lemn sculptat, sunt specialitatea noastră. Restaurăm lemnul, refacem umplutura și tapițăm cu grijă, ca piesa să își păstreze sufletul și să mai țină o generație.</p>
+<h3>Scaune și banchete de bucătărie</h3>
+<p>De la scaune simple la banchete complete de bucătărie, cu spătar și șezut, nasturi și finisaje curate. Pentru banchete noi, aduci doar suportul de PAL, iar noi adăugăm buretele, vatelina, materialul croit și nasturii.</p>
+<h3>Paturi tapițate, taburete și piese la comandă</h3>
+<p>Tăblii de pat tapițate, taburete rotunde sau pătrate, perne și piese speciale. Colaborăm și cu designeri de interior și exterior pentru lucrări la comandă.</p>
+<h3>Șei de scuter și motocicletă</h3>
+<p>Meseria a început cu o șa de scuter și o facem și azi cu aceeași plăcere: imitație de piele rezistentă, cusături curate, confort la drum lung.</p>
+</section>
+
+<section>
+<h2>Cum lucrăm, pas cu pas</h2>
+<div class="steps">
+<div class="step"><b>PASUL 1</b><h3>Vorbim pe îndelete</h3><p>Ne suni sau vii la atelier. Îți arătăm mostrarele cât timp ai nevoie și îți explicăm fiecare variantă, fără grabă.</p></div>
+<div class="step"><b>PASUL 2</b><h3>Desfacem și verificăm</h3><p>Demontăm tapițeria veche, verificăm cadrul, arcurile și buretele. Ce e bun păstrăm, ce e uzat înlocuim.</p></div>
+<div class="step"><b>PASUL 3</b><h3>Retapițăm</h3><p>Croim, coasem și tapițăm cu atenție la fiecare cusătură și fiecare colț. Aici se vede meseria.</p></div>
+<div class="step"><b>PASUL 4</b><h3>Rezultatul final</h3><p>Eleganță și confort pentru mulți ani. Mai bine decât originalul — nu e doar un slogan, e promisiunea noastră.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Întrebări frecvente</h2>
+<details><summary>Cât costă retapițarea unei canapele?</summary><p>Prețul depinde de dimensiune, model, starea cadrului și materialul ales. Cel mai corect: trimite-ne o poză sau vino la atelier, îți arătăm mostrarele și îți spunem prețul exact înainte să începem, fără surprize.</p></details>
+<details><summary>Merită retapițată sau mai bine cumpăr una nouă?</summary><p>Dacă cadrul e bun, retapițarea iese de obicei mai bine decât o canapea nouă de același preț: păstrezi o structură solidă și alegi tu materialul și culoarea. Mobilierul vechi, bine făcut, merită aproape întotdeauna o a doua viață.</p></details>
+<details><summary>Cât durează o lucrare?</summary><p>Depinde de piesă și de cât de încărcat e atelierul. La discuția inițială îți spunem un termen realist și îl respectăm.</p></details>
+<details><summary>Ce materiale aveți?</summary><p>Stofe, catifele, piele și imitație de piele, în multe culori și texturi. La atelier le poți vedea și atinge în mostrare, cât timp ai nevoie ca să te hotărăști.</p></details>
+<details><summary>Din ce localități primiți clienți?</summary><p>Din Gherla, Dej, Cluj-Napoca și toate localitățile din jur: Mintiu Gherlii, Fizeșu Gherlii, Bunești, Nima, Sic, Bonț, Nicula, Săcălaia, Țaga, Sucutard, Geaca, Iclod, Livada, Bonțida, Jucu și altele. Sună-ne și găsim o soluție.</p></details>
+<details><summary>Faceți și lucrări noi, la comandă?</summary><p>Da. Banchete de bucătărie, tăblii de pat, taburete și piese speciale, inclusiv în colaborare cu designeri de interior și exterior.</p></details>
+</section>
+
+<section>
+<h2>Unde ne găsești</h2>
+<p class="places">Atelierul e în <strong>Gherla, Strada Plugarilor 1</strong>, județul Cluj. Program: luni–vineri 10:00–20:00, sâmbătă 12:00–16:30.</p>
+<p class="places">Clienții noștri vin din Gherla · Dej · Cluj și din Mintiu, Fizeș, Bunești, Nima, Sic, Bonț, Nicula, Săcălaia, Țaga, Sucutard, Lac, Geaca, Iclod, Livada, Bonțida, Jucu... și altele.</p>
+</section>
+
+<section>
+<div class="cta">
+<h2>Ai o piesă care merită o a doua viață?</h2>
+<p>Sună-ne cu încredere. Vorbim pe îndelete, îți arătăm mostrarele și găsim împreună varianta potrivită.</p>
+<a class="phone" href="tel:+40770148119">0770.148.119</a>
+<p>Apelați cu încredere la serviciile noastre.</p>
+</div>
+</section>
 </div>
 
-<div id="lightbox" onclick="if(event.target===this) closeLightbox()">
-  <button class="close-lb" onclick="closeLightbox()">×</button>
-  <button class="lb-nav lb-prev" onclick="lbNav(-1)">‹</button>
-  <img id="lightboxImg" src="" alt="">
-  <button class="lb-nav lb-next" onclick="lbNav(1)">›</button>
-</div>
-
-<div id="settings">
-  <h2 style="margin-bottom:0.8rem; font-family:'Playfair Display',serif;">Setări</h2>
-  <div class="settings-group">
-    <label>Temă</label>
-    <select id="themeSelect" onchange="changeTheme(this.value)">
-      <option value="light">Light</option>
-      <option value="dark">Dark</option>
-    </select>
-  </div>
-  <div class="settings-group">
-    <label>Mărime text</label>
-    <select id="fontSizeSelect" onchange="changeFontSize(this.value)">
-      <option value="small">Mic</option>
-      <option value="normal" selected>Normal</option>
-      <option value="large">Mare</option>
-      <option value="xlarge">Foarte mare</option>
-    </select>
-  </div>
-  <div class="btn-row">
-    <button class="btn btn-secondary" onclick="closeSettings()">Închide</button>
-    <button class="btn btn-primary" onclick="saveSettings()">Salvează</button>
-  </div>
-</div>
-
-<div id="backupPanel" style="display:none; position:fixed; top:0; left:0; right:0; bottom:0; background:var(--bg); z-index:350; overflow-y:auto; padding:1rem;">
-  <h2 style="margin-bottom:0.8rem; font-family:'Playfair Display',serif;">Backup-uri</h2>
-  <p style="font-size:0.9rem; color:var(--muted); margin-bottom:1rem;">Salvează toate lucrările într-un fișier pe care îl poți păstra sau trimite.</p>
-  <div class="btn-row">
-    <button class="btn btn-primary" onclick="exportBackup()">Salvează Backup nou</button>
-  </div>
-  <input type="file" id="importFile" accept=".json" style="display:none;" onchange="importBackup(this)">
-  <div id="backupList" style="margin-top:1.2rem;"></div>
-  <div class="btn-row" style="margin-top:1.5rem;">
-    <button class="btn btn-secondary" onclick="closeBackup()">Închide</button>
-  </div>
-</div>
-
-<div id="editor">
-  <h2 id="editorTitle" style="margin-bottom:0.8rem; font-family:'Playfair Display',serif;">Lucrare</h2>
-  <div class="settings-group">
-    <label>Denumire lucrare</label>
-    <input type="text" id="workName" placeholder="Ex: Canapea living">
-  </div>
-  <div class="settings-group">
-    <label>Data</label>
-    <input type="date" id="workDate">
-  </div>
-  <div class="settings-group">
-    <label>Poze (încarcă de pe telefon)</label>
-    <input type="file" id="photoInput" accept="image/*" multiple onchange="handlePhotos(this)">
-    <div class="photo-list" id="photoList"></div>
-    <small style="color:var(--muted);">Pozele se salvează acum pe telefon cu spațiu mai mare. Poți adăuga mai multe.</small>
-  </div>
-  <div class="settings-group">
-    <label>Descriere</label>
-    <textarea id="workDesc" rows="4" placeholder="Detalii despre lucrare..."></textarea>
-  </div>
-  <div class="btn-row">
-    <button class="btn btn-secondary" onclick="closeEditor()">Anulează</button>
-    <button class="btn btn-primary" onclick="saveWork()">Salvează</button>
-  </div>
-  <button class="btn btn-danger" onclick="deleteCurrentWork()">Șterge lucrare</button>
-</div>
-
-<script>
-let data = {
-  settings: { theme: "light", fontSize: "normal" },
-  tabs: [
-    { id: "paturi", name: "Paturi Matrimoniale", works: [] },
-    { id: "canapele", name: "Canapele", works: [] },
-    { id: "coltare", name: "Colțare", works: [] },
-    { id: "fotolii", name: "Fotolii", works: [] },
-    { id: "scaune", name: "Scaune", works: [] }
-  ]
-};
-let currentTab = "paturi";
-let editingWork = null;
-let editMode = false;
-let tempPhotos = [];
-
-let dbPromise = null;
-function openDB() {
-  if (dbPromise) return dbPromise;
-  dbPromise = new Promise((resolve, reject) => {
-    const req = indexedDB.open("TapiterieDB", 2);
-    req.onupgradeneeded = e => {
-      const db = e.target.result;
-      if (!db.objectStoreNames.contains("data")) db.createObjectStore("data");
-      if (!db.objectStoreNames.contains("backups")) db.createObjectStore("backups", { keyPath: "id" });
-    };
-    req.onsuccess = e => resolve(e.target.result);
-    req.onerror = () => reject(req.error);
-  });
-  return dbPromise;
-}
-
-async function loadData() {
-  try {
-    const db = await openDB();
-    const tx = db.transaction("data", "readonly");
-    const store = tx.objectStore("data");
-    const req = store.get("main");
-    await new Promise(r => { req.onsuccess = r; req.onerror = r; });
-    if (req.result) data = req.result;
-  } catch(e) { console.warn("Load failed", e); }
-  applySettings();
-  renderTabs();
-  renderWorks();
-}
-
-async function saveData() {
-  try {
-    const db = await openDB();
-    const tx = db.transaction("data", "readwrite");
-    const store = tx.objectStore("data");
-    store.put(data, "main");
-    await new Promise((resolve, reject) => {
-      tx.oncomplete = resolve;
-      tx.onerror = () => reject(tx.error);
-    });
-    alert("Salvat cu succes pe telefon!");
-    return true;
-  } catch(e) {
-    alert("Nu s-a putut salva. Încearcă din nou sau fă un Backup.");
-    console.error(e);
-    return false;
-  }
-}
-
-function openBackup() {
-  document.getElementById('backupPanel').style.display = 'block';
-  renderBackupList();
-}
-function closeBackup() {
-  document.getElementById('backupPanel').style.display = 'none';
-}
-
-async function exportBackup() {
-  const d = new Date();
-  const dateStr = `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
-  const id = "backup-" + Date.now();
-  const backup = {
-    id,
-    name: "Backup " + dateStr,
-    date: d.toISOString(),
-    data: JSON.parse(JSON.stringify(data))
-  };
-  try {
-    const db = await openDB();
-    const tx = db.transaction("backups", "readwrite");
-    tx.objectStore("backups").put(backup);
-    await new Promise((res, rej) => { tx.oncomplete = res; tx.onerror = () => rej(tx.error); });
-    const blob = new Blob([JSON.stringify(backup, null, 2)], { type: 'application/json' });
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(blob);
-    a.download = `Backup-${dateStr}.json`;
-    a.click();
-    URL.revokeObjectURL(a.href);
-    alert("Backup salvat: " + backup.name);
-    renderBackupList();
-  } catch(e) {
-    alert("Eroare la salvare backup.");
-    console.error(e);
-  }
-}
-
-async function restoreBackup(id) {
-  if (!confirm("Refaci datele din acest backup? Datele curente vor fi înlocuite.")) return;
-  try {
-    const db = await openDB();
-    const tx = db.transaction("backups", "readonly");
-    const req = tx.objectStore("backups").get(id);
-    const backup = await new Promise((res, rej) => { req.onsuccess = () => res(req.result); req.onerror = rej; });
-    if (backup && backup.data) {
-      data = backup.data;
-      await saveData();
-      loadData();
-      closeBackup();
-      alert("Backup restaurat!");
-    }
-  } catch(e) {
-    alert("Nu am putut restaura backup-ul.");
-  }
-}
-
-async function deleteBackup(id) {
-  if (!confirm("Ștergi acest backup?")) return;
-  try {
-    const db = await openDB();
-    const tx = db.transaction("backups", "readwrite");
-    tx.objectStore("backups").delete(id);
-    await new Promise((res, rej) => { tx.oncomplete = res; tx.onerror = () => rej(tx.error); });
-    renderBackupList();
-  } catch(e) {}
-}
-
-async function renderBackupList() {
-  const listEl = document.getElementById("backupList");
-  try {
-    const db = await openDB();
-    if (!db.objectStoreNames.contains("backups")) {
-      listEl.innerHTML = `<p style="font-size:0.85rem; color:var(--muted);">Niciun backup salvat încă.</p>`;
-      return;
-    }
-    const tx = db.transaction("backups", "readonly");
-    const req = tx.objectStore("backups").getAll();
-    const backups = await new Promise((res, rej) => { 
-      req.onsuccess = () => res(req.result || []); 
-      req.onerror = () => rej(req.error); 
-    });
-    backups.sort((a,b) => new Date(b.date) - new Date(a.date));
-    if (backups.length === 0) {
-      listEl.innerHTML = `<p style="font-size:0.85rem; color:var(--muted);">Niciun backup salvat încă.</p>`;
-      return;
-    }
-    listEl.innerHTML = backups.map(b => `
-      <div style="background:var(--card); border:1px solid var(--border); border-radius:10px; padding:0.7rem; margin-bottom:0.5rem;">
-        <div style="font-weight:600; margin-bottom:0.4rem;">${b.name}</div>
-        <div style="display:flex; gap:0.4rem; flex-wrap:wrap;">
-          <button class="btn btn-primary" style="flex:1; min-height:36px; font-size:0.8rem;" onclick="restoreBackup('${b.id}')">Refacere</button>
-          <button class="btn btn-danger" style="flex:0.7; min-height:36px; font-size:0.8rem; margin:0;" onclick="deleteBackup('${b.id}')">Șterge</button>
-        </div>
-      </div>
-    `).join("");
-  } catch(e) {
-    console.error("Backup list error:", e);
-    listEl.innerHTML = `<p style="font-size:0.85rem; color:var(--muted);">Niciun backup salvat încă.<br><small>Apasă „Salvează Backup nou” ca să creezi unul.</small></p>`;
-  }
-}
-
-function applySettings() {
-  document.body.dataset.theme = data.settings.theme || "light";
-  document.body.className = "font-" + (data.settings.fontSize || "normal");
-  const themeSel = document.getElementById("themeSelect");
-  const fontSel = document.getElementById("fontSizeSelect");
-  if (themeSel) themeSel.value = data.settings.theme || "light";
-  if (fontSel) fontSel.value = data.settings.fontSize || "normal";
-}
-function changeTheme(t) { data.settings.theme = t; applySettings(); }
-function changeFontSize(s) { data.settings.fontSize = s; applySettings(); }
-function openSettings() { document.getElementById("settings").classList.add("show"); }
-function closeSettings() { document.getElementById("settings").classList.remove("show"); }
-function saveSettings() { if (saveData()) closeSettings(); }
-
-function renderTabs() {
-  const bar = document.getElementById("tabsBar");
-  bar.innerHTML = "";
-  data.tabs.forEach(tab => {
-    const btn = document.createElement("button");
-    btn.className = "tab-btn" + (tab.id === currentTab ? " active" : "");
-    btn.textContent = tab.name;
-    btn.onclick = () => { currentTab = tab.id; renderTabs(); renderWorks(); };
-    bar.appendChild(btn);
-  });
-  if (editMode) {
-    const add = document.createElement("button");
-    add.className = "tab-btn";
-    add.style.background = "var(--accent)";
-    add.style.color = "#111";
-    add.style.fontWeight = "700";
-    add.textContent = "+ Tab";
-    add.onclick = addTab;
-    bar.appendChild(add);
-  }
-}
-
-function renderWorks() {
-  const cont = document.getElementById("worksContainer");
-  cont.innerHTML = "";
-  const tab = data.tabs.find(t => t.id === currentTab);
-  if (!tab) return;
-  tab.works.forEach((w, i) => {
-    const div = document.createElement("div");
-    div.className = "work-item";
-    const photosHtml = (w.photos || []).map((p, pi) => `<img src="${p}" class="${pi===0?'active':''}" onclick="event.stopPropagation(); openLightbox(this.src)">`).join("");
-    const navHtml = (w.photos && w.photos.length > 1) ? `<button class="car-nav prev" onclick="navCar(${i},-1)">‹</button><button class="car-nav next" onclick="navCar(${i},1)">›</button>` : "";
-    const thumb = (w.photos && w.photos[0]) ? `<img class="work-thumb" src="${w.photos[0]}" alt="">` : `<div class="work-thumb"></div>`;
-    div.innerHTML = `
-      <div class="work-title" onclick="toggleWork(this)">
-        ${thumb}
-        <div class="work-title-text">
-          <span>${w.name}</span>
-          <small>${w.date || ""}</small>
-        </div>
-      </div>
-      <div class="work-content">
-        <div class="carousel" id="car-${i}">${photosHtml}${navHtml}</div>
-        <div class="work-desc">${w.desc || ""}</div>
-        <div class="work-cta">
-          <a href="tel:0770148119" class="cta-phone">📞 0770.148.119</a>
-          <a href="https://wa.me/40770148119" class="cta-wa" target="_blank">WhatsApp</a>
-        </div>
-        ${editMode ? `<button class="btn btn-secondary" style="width:100%;margin-top:0.45rem;" onclick="editWork(${i})">Editează</button>` : ""}
-      </div>`;
-    cont.appendChild(div);
-  });
-  if (editMode) {
-    const addBtn = document.createElement("button");
-    addBtn.className = "btn btn-primary";
-    addBtn.style.width = "100%";
-    addBtn.style.marginTop = "0.45rem";
-    addBtn.textContent = "+ Adaugă lucrare";
-    addBtn.onclick = () => openEditor(null);
-    cont.appendChild(addBtn);
-  }
-}
-
-function toggleWork(el) {
-  el.parentElement.classList.toggle("open");
-}
-
-let lbPhotos = [];
-let lbIndex = 0;
-
-function openLightbox(src) {
-  const workEl = event.target.closest('.work-item');
-  if (workEl) {
-    const imgs = workEl.querySelectorAll('.carousel img');
-    lbPhotos = Array.from(imgs).map(img => img.src);
-    lbIndex = lbPhotos.indexOf(src);
-    if (lbIndex < 0) lbIndex = 0;
-  } else {
-    lbPhotos = [src];
-    lbIndex = 0;
-  }
-  showLbPhoto();
-  document.getElementById('lightbox').classList.add('show');
-}
-function showLbPhoto() {
-  if (lbPhotos.length === 0) return;
-  document.getElementById('lightboxImg').src = lbPhotos[lbIndex];
-}
-function lbNav(dir) {
-  if (lbPhotos.length <= 1) return;
-  lbIndex = (lbIndex + dir + lbPhotos.length) % lbPhotos.length;
-  showLbPhoto();
-}
-function closeLightbox() {
-  document.getElementById('lightbox').classList.remove('show');
-  document.getElementById('lightboxImg').src = '';
-  lbPhotos = [];
-}
-
-let touchStartX = 0;
-document.addEventListener('touchstart', e => {
-  if (document.getElementById('lightbox').classList.contains('show')) {
-    touchStartX = e.changedTouches[0].screenX;
-  }
-}, {passive: true});
-document.addEventListener('touchend', e => {
-  if (!document.getElementById('lightbox').classList.contains('show')) return;
-  const diff = e.changedTouches[0].screenX - touchStartX;
-  if (Math.abs(diff) > 50) lbNav(diff < 0 ? 1 : -1);
-}, {passive: true});
-
-function navCar(workIdx, dir) {
-  const car = document.getElementById("car-" + workIdx);
-  if (!car) return;
-  const imgs = car.querySelectorAll("img");
-  if (imgs.length === 0) return;
-  let cur = 0;
-  imgs.forEach((img, i) => { if (img.classList.contains("active")) cur = i; });
-  imgs[cur].classList.remove("active");
-  cur = (cur + dir + imgs.length) % imgs.length;
-  imgs[cur].classList.add("active");
-}
-function toggleEdit() {
-  editMode = !editMode;
-  const btn = document.querySelector(".header-actions button:last-child");
-  if (btn) btn.textContent = editMode ? "Gata" : "Edit";
-  renderTabs();
-  renderWorks();
-}
-
-function addTab() {
-  const name = prompt("Nume tab nou:");
-  if (!name) return;
-  data.tabs.push({ id: Date.now().toString(), name, works: [] });
-  saveData();
-  renderTabs();
-}
-
-function openEditor(idx) {
-  editingWork = idx;
-  tempPhotos = [];
-  const tab = data.tabs.find(t => t.id === currentTab);
-  if (idx !== null && tab) {
-    const w = tab.works[idx];
-    document.getElementById("workName").value = w.name || "";
-    document.getElementById("workDate").value = w.date || "";
-    document.getElementById("workDesc").value = w.desc || "";
-    tempPhotos = [...(w.photos || [])];
-  } else {
-    document.getElementById("workName").value = "";
-    document.getElementById("workDate").value = new Date().toISOString().slice(0,10);
-    document.getElementById("workDesc").value = "";
-  }
-  renderPhotoList();
-  document.getElementById("editor").classList.add("show");
-}
-function closeEditor() { document.getElementById("editor").classList.remove("show"); }
-
-function handlePhotos(input) {
-  const files = [...input.files];
-  files.forEach(file => {
-    if (!file.type.startsWith('image/')) return;
-    resizeImage(file, 600, 0.45).then(dataUrl => {
-      tempPhotos.push(dataUrl);
-      renderPhotoList();
-    }).catch(() => {
-      alert("Nu am putut procesa poza " + file.name);
-    });
-  });
-  input.value = "";
-}
-
-function resizeImage(file, maxWidth, quality) {
-  return new Promise((resolve, reject) => {
-    const img = new Image();
-    const url = URL.createObjectURL(file);
-    img.onload = () => {
-      URL.revokeObjectURL(url);
-      let w = img.width, h = img.height;
-      if (w > maxWidth) {
-        h = Math.round(h * maxWidth / w);
-        w = maxWidth;
-      }
-      const canvas = document.createElement('canvas');
-      canvas.width = w;
-      canvas.height = h;
-      const ctx = canvas.getContext('2d');
-      ctx.drawImage(img, 0, 0, w, h);
-      resolve(canvas.toDataURL('image/jpeg', quality));
-    };
-    img.onerror = reject;
-    img.src = url;
-  });
-}
-
-function renderPhotoList() {
-  const list = document.getElementById("photoList");
-  list.innerHTML = tempPhotos.map((p, i) => `
-    <div class="photo-item" draggable="true" data-index="${i}">
-      <img src="${p}">
-      <button class="del" onclick="event.stopPropagation(); tempPhotos.splice(${i},1); renderPhotoList()">×</button>
-    </div>`).join("");
-
-  const items = list.querySelectorAll('.photo-item');
-  let dragSrc = null;
-  items.forEach(item => {
-    item.addEventListener('dragstart', e => {
-      dragSrc = item;
-      item.classList.add('dragging');
-      e.dataTransfer.effectAllowed = 'move';
-    });
-    item.addEventListener('dragend', () => item.classList.remove('dragging'));
-    item.addEventListener('dragover', e => { e.preventDefault(); e.dataTransfer.dropEffect = 'move'; });
-    item.addEventListener('drop', e => {
-      e.preventDefault();
-      if (!dragSrc || dragSrc === item) return;
-      const from = parseInt(dragSrc.dataset.index);
-      const to = parseInt(item.dataset.index);
-      const moved = tempPhotos.splice(from, 1)[0];
-      tempPhotos.splice(to, 0, moved);
-      renderPhotoList();
-    });
-  });
-}
-
-function saveWork() {
-  const tab = data.tabs.find(t => t.id === currentTab);
-  if (!tab) return;
-  const work = {
-    name: document.getElementById("workName").value.trim() || "Lucrare",
-    date: document.getElementById("workDate").value,
-    desc: document.getElementById("workDesc").value,
-    photos: tempPhotos
-  };
-  if (editingWork === null) tab.works.push(work);
-  else tab.works[editingWork] = work;
-  if (saveData()) {
-    closeEditor();
-    renderWorks();
-  }
-}
-
-function editWork(i) { openEditor(i); }
-function deleteCurrentWork() {
-  if (!confirm("Ștergi această lucrare?")) return;
-  const tab = data.tabs.find(t => t.id === currentTab);
-  if (editingWork !== null && tab) tab.works.splice(editingWork, 1);
-  if (saveData()) {
-    closeEditor();
-    renderWorks();
-  }
-}
-
-loadData();
-
-if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register('sw.js').catch(() => {});
-}
-</script>
+<footer>Tapițerie Gherla · Strada Plugarilor 1, Gherla · Tel. 0770.148.119<br>Mai bine decât originalul.</footer>
+<a class="floatcall" href="tel:+40770148119">📞 Sună acum: 0770.148.119</a>
 </body>
 </html>
